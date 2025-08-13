@@ -16,7 +16,7 @@ class Casa {
                ", garagem=" + temGaragem +
                ", jardim=" + temJardim +
                ", piscina=" + temPiscina +
-               '}';
+               '}'; 
     }
 }
 

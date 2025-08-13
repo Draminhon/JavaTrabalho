@@ -12,7 +12,7 @@ class TV implements Dispositivo {
     public void desligar() { System.out.println("TV desligada."); }
     public void setVolume(int volume) {
         System.out.println("Volume da TV: " + volume);
-    }
+    } 
 }
 
 // guardando a referência ao Dispositivo
